@@ -1,9 +1,41 @@
+.lehe-header {
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: space-between;
+}
+.vasak,.parem{
+  flex: 1;
+}
+.vasak{
+  text-align: center;
+}
+.parem{
+  text-align: right;
+}
 img {
-        width: 100px;
-        border-radius: 10px;
-        float: left;
-        margin-right: 10px;
-      }
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  align-items: left;
+  border: 4px;
+  object-fit: cover;
+}
+
+  
+
 .username {
-        font-weight: bold;
-      }      
+  text-align: right;
+  font-family: Arial, sans-serif;
+  display: flex;
+  align-items: right;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+}
+.card-text {
+  text-align: left;
+}

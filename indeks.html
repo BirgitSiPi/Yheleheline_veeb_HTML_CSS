@@ -1,17 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="keywords" content="html, css">
-    <meta name="description" content="...">
-    <title>YhelehelineVeeb</title>
-    <style>
-    </style>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="keywords" content="html, css" />
+    <meta name="description" content="..." />
+    <div class="vasak">
+<title>YhelehelineVeeb</title>
+    </div>
+    <link rel="stylesheet" href="css/styles.css">
   </head>
   <body>
-    <img src="images/pilt.jpg" alt="passikas" />
-    <p class="username">Birgit Sinisalu-Pihlak</p>
-    <p>Tulevane UX/UI Disainer</p>
+    <header>
+      <nav aria-label="Põhinavigatsioon" class="navigatsion">
+     <div class="parem">   
+      <a href="#sissejuhatus">Sissejuhatus</a>
+        <a href="#teooria">Teooria</a>
+        <a href="#kontakt">Kontakt</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section id="sissejuhatus">
+        <h2>Sissejuhatus</h2>
+        <p>Mis on HTML?</p>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem
+          voluptatem accusantium et enim neque nostrum. Omnis maxime fugiat, ab
+          ipsum, possimus est quos quod veniam quis architecto blanditiis
+          temporibus amet?
+        </p>
+
+      </section>
+      <section id="teooria">
+        <h2>Teooria</h2>
+        <p>HTML tähendus.</p>
+        <p> 1 Hero pilt: picture + AVIF/WebP fallback (lokaalne assets/)</p>
+        <img src="kosmos.avif" alt="Õppeveebi kangelaspilt" width="1200" height="600" fetchpriority="high">
+      </section>
+    </main>
+    <div class="card">
+      <img src="images/pilt.jpg" class="pilt" alt="birgit" />
+      <div class="card=text">
+        <p class="username">Birgit Sinisalu-Pihlak</p>
+        <p class="username">UX/UI Disainer</p>
+        <p class="username">Telefon: +372 5550 5797</p>
+        <p class="username">E-Mail: Birgit.Sinisalu@voco.ee</p>
+      </div>
+    </div>
   </body>
 </html>
