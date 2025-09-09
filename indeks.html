@@ -5,24 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="keywords" content="html, css" />
     <meta name="description" content="..." />
-    <div class="vasak">
-<title>YhelehelineVeeb</title>
-    </div>
+    <title>YhelehelineVeeb</title>
     <link rel="stylesheet" href="css/styles.css">
   </head>
   <body>
-    <header>
-      <nav aria-label="Põhinavigatsioon" class="navigatsion">
-     <div class="parem">   
-      <a href="#sissejuhatus">Sissejuhatus</a>
-        <a href="#teooria">Teooria</a>
-        <a href="#kontakt">Kontakt</a>
+ <header>
+  <div class="header-container">
+  <nav aria-label="Põhinavigatsioon" class="navigatsion">
+       <a href="#sissejuhatus">Sissejuhatus</a>
+       <a href="#teooria">Teooria</a>
+       <a href="#kontakt">Kontakt</a>
+   <section id="sissejuhatus">
+   </nav>
+        </section>
         </div>
-      </nav>
+
     </header>
     <main>
-      <section id="sissejuhatus">
-        <h2>Sissejuhatus</h2>
+      <div class="tagataust">
+      </div>
+    <h2>Sissejuhatus</h2>
         <p>Mis on HTML?</p>
         <p>
           Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem
@@ -30,24 +32,46 @@
           ipsum, possimus est quos quod veniam quis architecto blanditiis
           temporibus amet?
         </p>
-        <p></p>
-
-      </section>
+       </section>
       <section id="teooria">
         <h2>Teooria</h2>
         <p>HTML tähendus.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam magni dolore aliquam culpa, ullam quam aliquid odio iusto aut iure atque doloribus doloremque quisquam tempore omnis soluta excepturi dolores tenetur. Ex, dolores. Sed inventore libero, at voluptatibus consequuntur iste voluptate doloremque ab. Officiis iure tempore fugiat dolores labore architecto esse quis voluptate cupiditate deserunt, placeat assumenda unde obcaecati autem sint optio atque eos exercitationem ipsum beatae hic ratione earum ipsam distinctio. Necessitatibus esse molestias exercitationem cum delectus alias voluptas odit eligendi nemo sit harum eius reiciendis doloribus non rem tenetur possimus voluptatibus voluptates, maxime a minus? Fuga voluptate aperiam quas?</p>
         <p> 1 Hero pilt: picture + AVIF/WebP fallback (lokaalne assets/)</p>
-        <img src="kosmos.avif" alt="Õppeveebi kangelaspilt" width="1200" height="600" fetchpriority="high">
+        <div class="meedia">
+
+        <div class="hero-image">  
+          <img src="images/kosmos.jpg" alt="Õppeveebi kangelaspilt" />
+         </div>
+         
+         <div class="video">
+  <video width="320" height="240" controls>
+    <source src="images/loojang.mp4" type="video/mp4">
+    
+  Your browser does not support the video tag.
+  </video>
+</div>
+</div>
       </section>
     </main>
-    <div class="card">
-      <img src="images/pilt.jpg" class="pilt" alt="birgit" />
-      <div class="card=text">
+
+    
+
+<div class="card">
+       <div class="business-card">
+        <img src="images/kass.jpeg" class="pilt" alt="kevin" >
+        
         <p class="username">Birgit Sinisalu-Pihlak</p>
         <p class="username">UX/UI Disainer</p>
         <p class="username">Telefon: +372 5550 5797</p>
         <p class="username">E-Mail: Birgit.Sinisalu@voco.ee</p>
-      </div>
-    </div>
-  </body>
+        </div>
+</div>
+    </body>
+
+    <footer>
+<div class="footer-container">
+
+</div>
+  </footer>
 </html>

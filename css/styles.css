@@ -1,17 +1,33 @@
-.lehe-header {
+.navigatsioon {
   padding: 20px;
   font-family: Arial, Helvetica, sans-serif;
+  background-color: hsl(196, 66%, 76%);
+}
+
+body{
+  background-color: rgb(188, 239, 203);
+  }
+
+.header-container{
+  background-color: hsl(196, 66%, 76%);
+  height: 100px;
+  display: grid;
+  align-items: center;
+  justify-content: end;
+
+}
+.body {
+  background-image: url("../images/taevas.jpg");
+  background-repeat: round;
+}
+.sissejuhatus{
+  margin-left: 20px;
+  align-items: center;
   display: flex;
-  justify-content: space-between;
 }
-.vasak,.parem{
-  flex: 1;
-}
-.vasak{
-  text-align: center;
-}
-.parem{
-  text-align: right;
+.meedia{
+  display: grid;
+  grid: 4;
 }
 img {
   width: 100px;
@@ -22,8 +38,17 @@ img {
   border: 4px;
   object-fit: cover;
 }
-
-  
+.video{
+  display: flex;
+  width: 320;
+  height: 240;
+  background-color: grid;
+  padding-bottom: 10px;
+}
+.hero-image{
+  width:300px;
+  height: 300px;
+}
 
 .username {
   text-align: right;
@@ -32,10 +57,26 @@ img {
   align-items: right;
 }
 
-.card {
+.card{
+height: 300px;
+width: 600px;
+outline: 3px solid blueviolet;
+background-color: aliceblue;
+display: grid;
+grid: 2;
+
+}
+
+.business-card {
+grid-template-columns: auto;
+text-align: right;
+align-items: center;
+}
+ .footer-container{
+  background-color:  hsl(196, 66%, 76%);
+  height: 200px;
   display: flex;
-  align-items: center;
-}
-.card-text {
-  text-align: left;
-}
+ }
+ .pilt{
+  margin-left: 10px;
+ }
