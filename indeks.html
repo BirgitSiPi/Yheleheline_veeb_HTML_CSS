@@ -1,57 +1,111 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <body>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="keywords" content="html, css" />
     <meta name="description" content="..." />
+    
     <title>YhelehelineVeeb</title>
     <link rel="stylesheet" href="css/styles.css">
+
   </head>
-  <body>
+
  <header>
-  <div class="header-container">
-  <nav aria-label="Põhinavigatsioon" class="navigatsion">
+ <div class="header-container">
+    <div class="hero-image">  
+      <img src="images/kosmos.jpg" alt="Õppeveebi kangelaspilt" />
+     </div>
+     <h1>Õppeveeb</h1>
+    <nav aria-label="Põhinavigatsioon" class="navigatsioon">
        <a href="#sissejuhatus">Sissejuhatus</a>
        <a href="#teooria">Teooria</a>
        <a href="#kontakt">Kontakt</a>
    <section id="sissejuhatus">
-   </nav>
-        </section>
-        </div>
+ </section>
+</nav>
+ </div>
+ </header>
 
-    </header>
+
     <main>
-      <div class="tagataust">
+      <div class="flex-container">
+        <div><section id="sissejuhatus">
+        <h2>Sissejuhatus</h2>
+          <p>Mis on HTML?</p>
+          <p>
+            HTML ehk Hypertext Markup Language on standardne märgistuskeel veebilehtede ja veebirakenduste loomiseks. 
+            HTML-i kasutatakse veebilehel kuvatava sisu struktureerimiseks ja vormindamiseks ning seda saab kasutada piltide, videote ja muu multimeediumi lisamiseks
+          </p>
+          </section>
+        </div>
+        <div class="video">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/qz0aGYrrlhU?si=CbzdTc2UBkZ7knP_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
       </div>
-    <h2>Sissejuhatus</h2>
-        <p>Mis on HTML?</p>
-        <p>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem
-          voluptatem accusantium et enim neque nostrum. Omnis maxime fugiat, ab
-          ipsum, possimus est quos quod veniam quis architecto blanditiis
-          temporibus amet?
-        </p>
-       </section>
+
       <section id="teooria">
         <h2>Teooria</h2>
-        <p>HTML tähendus.</p>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam magni dolore aliquam culpa, ullam quam aliquid odio iusto aut iure atque doloribus doloremque quisquam tempore omnis soluta excepturi dolores tenetur. Ex, dolores. Sed inventore libero, at voluptatibus consequuntur iste voluptate doloremque ab. Officiis iure tempore fugiat dolores labore architecto esse quis voluptate cupiditate deserunt, placeat assumenda unde obcaecati autem sint optio atque eos exercitationem ipsum beatae hic ratione earum ipsam distinctio. Necessitatibus esse molestias exercitationem cum delectus alias voluptas odit eligendi nemo sit harum eius reiciendis doloribus non rem tenetur possimus voluptatibus voluptates, maxime a minus? Fuga voluptate aperiam quas?</p>
-        <p> 1 Hero pilt: picture + AVIF/WebP fallback (lokaalne assets/)</p>
-        <div class="meedia">
 
-        <div class="hero-image">  
-          <img src="images/kosmos.jpg" alt="Õppeveebi kangelaspilt" />
-         </div>
-         
-         <div class="video">
-  <video width="320" height="240" controls>
-    <source src="images/loojang.mp4" type="video/mp4">
-    
-  Your browser does not support the video tag.
-  </video>
-</div>
-</div>
+        <p>Mida on vaja teha?</p>
+
+        <div class="grid">
+          <div class="kast">
+            <img src="images/folder.svg" alt="folderi pilt">
+            <h3>Kaustad ja Failid</h3>
+            <p>Loo index.html ja  css/style.css.</p>
+      </div>
+      <div class="kast">
+        <img src="images/link.svg" alt="lingi pilt">
+       <h3>Struktuur ja navigeerimine</h3>
+       <p>Kasuta skeleti: header (koos naviga), main (mitu section-it, igal unikaalne id), footer.
+
+        Seo nav-lingid section-id väärtustega 
+        
+        Lisa skip-link </p>
+      </div>
+      <div class="kast">
+        <img src="images/meedia.svg" alt="meedia pilt">
+        <h3>Meedia</h3>
+        <p>Kasuta hero-pilti  img -iga (vähemalt 1 kaasaegne formaat või välislink + fallback).
+
+          Lisa üks pilt lingina (üks viib välisele saidile target="_blank" rel="noopener", teine viib lehe sees ankrusse).
+          
+          Soovi korral lisa lühike video  track  subtiitritega või inline-SVG ikoon.</p>
+      </div>
+        <div class="kast">
+          <img src="images/text.svg" alt="texti pilt">
+       <h3>CSS(Väline fail)</h3>
+       <P>Tüpograafia (keha tekst, H1–H2, lõiguvahed).
+
+        Pseudoklassid: vähemalt :hover ja :focus.
+        
+        Üks klassi-selektor, üks ID-selektor, üks atribuudi-selektor.
+        
+        Kasuta rem (teksti suurused), px (peened piirjooned), em (komponent-sisesed skaalad).</P>
+      </div>
+        <div class="kast">
+          <img src="images/grid.svg" alt="ruudistik">
+        <h3>Paigutus</h3>
+        <p>Tee üks rida Flexboxiga (nt nupuread/kaardiread).
+
+          Tee kaartide/plokkide Grid paigutus: repeat(auto-fit, minmax(…)).</p>
+      </div>
+        <div class="kast">
+          <img src="images/murde.svg" alt="nool murdub">
+          <h3>RWD & A11y</h3>
+       <p>Mobile-first; minimaalselt üks murdepunkt (nt 768px).
+
+        Piltidel max-width:100% ja sobiv lazy loading seal, kus mõistlik.
+        
+        Nähtav fookus (:focus-visible), alt-tekst piltidele, loogiline pealkirjahierarhia.</p>
+      </div>
+      </div>
+
+        <section id="kontakt">
+          <h3>Kontakt</h3>
+      
       </section>
     </main>
 
@@ -60,18 +114,21 @@
 <div class="card">
        <div class="business-card">
         <img src="images/kass.jpeg" class="pilt" alt="kevin" >
-        
+        <ul>
         <p class="username">Birgit Sinisalu-Pihlak</p>
         <p class="username">UX/UI Disainer</p>
-        <p class="username">Telefon: +372 5550 5797</p>
+        
         <p class="username">E-Mail: Birgit.Sinisalu@voco.ee</p>
-        </div>
+      </ul>
+       </div>
 </div>
-    </body>
+
 
     <footer>
 <div class="footer-container">
-
+  <img src="images/kaart.svg" alt="maarkaart logo">
+  <img src="images/pall.svg" alt="kuumaohuopall">
 </div>
   </footer>
+</body>
 </html>
