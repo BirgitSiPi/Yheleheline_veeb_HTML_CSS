@@ -1,63 +1,67 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <body>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="keywords" content="html, css" />
-    <meta name="description" content="..." />
-    
+<!DOCTYPE html><html lang="et">
+    <head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Free Web tutorials">
+  <meta name="keywords" content="HTML, CSS, JavaScript">
+  <meta name="author" content="John Doe">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
     <title>YhelehelineVeeb</title>
     <link rel="stylesheet" href="css/styles.css">
-
-  </head>
-
+  <body>
  <header>
  <div class="header-container">
-    <div class="hero-image">  
-      <img src="images/kosmos.jpg" alt="Õppeveebi kangelaspilt" />
-     </div>
+    <div class="flex-container1">
+      <video controls>
+        <source src="images/loojang.mp4" type="video/mp4">
+        Sinu brauser ei toeta videot.
+      </video>
+      </div>
+     
+     <div class="flex-container">
      <h1>Õppeveeb</h1>
+     
+
     <nav aria-label="Põhinavigatsioon" class="navigatsioon">
        <a href="#sissejuhatus">Sissejuhatus</a>
        <a href="#teooria">Teooria</a>
-       <a href="#kontakt">Kontakt</a>
-   <section id="sissejuhatus">
- </section>
+       <a href="#kontakt">Kontakt</a> 
 </nav>
  </div>
- </header>
+</div>
+</header>
 
 
     <main>
       <div class="flex-container">
-        <div><section id="sissejuhatus">
+       <div><section id="sissejuhatus"></section>
         <h2>Sissejuhatus</h2>
           <p>Mis on HTML?</p>
           <p>
             HTML ehk Hypertext Markup Language on standardne märgistuskeel veebilehtede ja veebirakenduste loomiseks. 
             HTML-i kasutatakse veebilehel kuvatava sisu struktureerimiseks ja vormindamiseks ning seda saab kasutada piltide, videote ja muu multimeediumi lisamiseks
           </p>
-          </section>
         </div>
         <div class="video">
             <iframe width="560" height="315" src="https://www.youtube.com/embed/qz0aGYrrlhU?si=CbzdTc2UBkZ7knP_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
           </div>
-      </div>
+        </div> 
+ 
 
       <section id="teooria">
         <h2>Teooria</h2>
-
+      </section>
         <p>Mida on vaja teha?</p>
 
         <div class="grid">
           <div class="kast">
-            <img src="images/folder.svg" alt="folderi pilt">
+            <img src="images/folder.svg" class="ikoon" alt="folderi pilt">
             <h3>Kaustad ja Failid</h3>
-            <p>Loo index.html ja  css/style.css.</p>
+            <p>Index.html   
+              css/style.css.</p>
       </div>
       <div class="kast">
-        <img src="images/link.svg" alt="lingi pilt">
+        <img src="images/link.svg"  class="ikoon" alt="lingi pilt">
        <h3>Struktuur ja navigeerimine</h3>
        <p>Kasuta skeleti: header (koos naviga), main (mitu section-it, igal unikaalne id), footer.
 
@@ -66,7 +70,7 @@
         Lisa skip-link </p>
       </div>
       <div class="kast">
-        <img src="images/meedia.svg" alt="meedia pilt">
+        <img src="images/meedia.svg" class="ikoon" alt="meedia pilt">
         <h3>Meedia</h3>
         <p>Kasuta hero-pilti  img -iga (vähemalt 1 kaasaegne formaat või välislink + fallback).
 
@@ -75,9 +79,9 @@
           Soovi korral lisa lühike video  track  subtiitritega või inline-SVG ikoon.</p>
       </div>
         <div class="kast">
-          <img src="images/text.svg" alt="texti pilt">
+          <img src="images/text.svg" class="ikoon" alt="teksi pilt">
        <h3>CSS(Väline fail)</h3>
-       <P>Tüpograafia (keha tekst, H1–H2, lõiguvahed).
+       <P>Tüpograafia (keha tekst, H1_H2, lõiguvahed).
 
         Pseudoklassid: vähemalt :hover ja :focus.
         
@@ -86,14 +90,14 @@
         Kasuta rem (teksti suurused), px (peened piirjooned), em (komponent-sisesed skaalad).</P>
       </div>
         <div class="kast">
-          <img src="images/grid.svg" alt="ruudistik">
+          <img src="images/grid.svg" class="ikoon" alt="ruudistik">
         <h3>Paigutus</h3>
         <p>Tee üks rida Flexboxiga (nt nupuread/kaardiread).
 
           Tee kaartide/plokkide Grid paigutus: repeat(auto-fit, minmax(…)).</p>
       </div>
         <div class="kast">
-          <img src="images/murde.svg" alt="nool murdub">
+          <img src="images/murde.svg" class="ikoon" alt="nool murdub">
           <h3>RWD & A11y</h3>
        <p>Mobile-first; minimaalselt üks murdepunkt (nt 768px).
 
@@ -105,29 +109,22 @@
 
         <section id="kontakt">
           <h3>Kontakt</h3>
-      
       </section>
-    </main>
-
     
-
 <div class="card">
        <div class="business-card">
-        <img src="images/kass.jpeg" class="pilt" alt="kevin" >
-        <ul>
-        <p class="username">Birgit Sinisalu-Pihlak</p>
-        <p class="username">UX/UI Disainer</p>
-        
-        <p class="username">E-Mail: Birgit.Sinisalu@voco.ee</p>
-      </ul>
+        <img src="images/kass.jpeg" class="images" alt="kevin">
        </div>
+        <ul>
+       <li>Birgit Sinisalu-Pihlak</li>
+       <li>UX/UI Disainer</li>
+       <li>E-Mail: Birgit.Sinisalu@voco.ee</li>
+      </ul>
 </div>
-
-
+</main>
     <footer>
 <div class="footer-container">
-  <img src="images/kaart.svg" alt="maarkaart logo">
-  <img src="images/pall.svg" alt="kuumaohuopall">
+  <img src="images/kosmos.jpg" class="liikuv-pilt" alt="Liikuv pilt">
 </div>
   </footer>
 </body>

@@ -1,19 +1,39 @@
 .navigatsioon {
   
-  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
   font-style: normal;
   display: block;
   font-style: black;
   height: 40px;
-  margin-left: 10px;
+  gap: 15px
+  ;
 }
+.fikseeritud-kast{
+  position: fixed;
+
+}
+
 h1{
-  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
   display: flex;
   align-items: center;
-  text-decoration-color: rgb(64, 40, 218);
+  text-decoration-color: rgb(229, 120, 180);
   height: 200px;
   font-size: 7em;
+  color: rgb(45, 97, 114);
+}
+.liikuv-pilt {
+  position: relative;
+  animation: edasiTagasi 3s ease-in-out infinite alternate;
+}
+
+@keyframes edasiTagasi {
+  0% {
+    left: 0;
+  }
+  100% {
+    left: 200px;
+  }
 }
 h2{
   font-size: 3em;
@@ -27,13 +47,13 @@ a:hover{
 body{
   background-color:  hsl(35, 66%, 76%);
   }
-.navigatsioon.header-container{
+.navigatsioon,.header-container{
   display: flex;
   align-items: center;
 }
 .header-container{
   height: 300px;
-  background-color:hwb(319 82% 7%);
+  background-color:hsl(35, 66%, 76%);
   outline: 10px solid 319 hwb(319 60% 8%);
   display: flex;
   justify-content: space-between; 
@@ -41,10 +61,8 @@ body{
   padding: 50px;
   
 }
-.hero-image{
-  width:200px;
-  height: 200px;
-}
+
+
 .sissejuhatus{
  flex-direction: column-reverse;
  column-count: 2;
@@ -61,18 +79,27 @@ body {
   display: flex;
 
 }
-.flex-container {
+.flex-container1{
   display: flex;
+  max-width: 50%;
+  height: 50%;
 }
-
-img {
-  width: 150px;
-  height: 150px;
-  border-radius: 50%;
+.flex-container{
+  display: flex;
+  margin-right: 20px;
+}
+img{
+  width: 100px;
+  height: 100px;
+  border-radius: 30%;
   margin-bottom: 15px;
   align-items: left;
   border: 4px;
   object-fit: cover;
+}
+.ikoon{
+  width: 50px;
+  height: 50px;
 }
 .video{
  height: auto;
@@ -82,8 +109,8 @@ img {
 }
 
 .hero-image{
-  width:300px;
-  height: 300px;
+background-image:  url("../images/kosmos.jpg");
+
 }
 
 .username {
@@ -94,13 +121,14 @@ img {
 }
 
 .card{
-height: 270px;
-width: 500px;
-outline: 3px solid blueviolet;
+height: 230px;
+width: 475px;
+outline: 3px solid rgb(226, 141, 43);
 background-color: aliceblue;
-display: grid;
-grid: 2;
+display: flex;
 align-items: center;
+gap: 10px;
+font: arial;
 
 }
 
@@ -113,9 +141,8 @@ align-items: center;
 
  .footer-container{
   background-color:rgb(235, 153, 209);
-  height: 300px;
-  justify-content: space-between;
-  display: flexbox;
+  height: 100px;
+  display: flex;
   padding: 30px;
    }
 
